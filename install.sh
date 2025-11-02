@@ -142,14 +142,14 @@ descargar_wipwn() {
     
     # Clonar repositorio
     echo -e "${AMARILLO}[*] Clonando repositorio...${RESET}"
-    git clone https://github.com/TU_USUARIO/wipwn-mejorado.git "$INSTALL_DIR" || {
+    git clone https://github.com/samVent2/wipwn-mejorado.git "$INSTALL_DIR" || {
         echo -e "${ROJO}[!] Error al clonar repositorio${RESET}"
         echo -e "${AMARILLO}[*] Creando directorio local...${RESET}"
         mkdir -p "$INSTALL_DIR"
         
         # Si no se puede clonar, descargar directamente
         echo -e "${AMARILLO}[*] Descargando archivo principal...${RESET}"
-        curl -o "$INSTALL_DIR/wipwn.py" https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/wipwn.py || {
+        curl -o "$INSTALL_DIR/wipwn.py" https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/wipwn.py || {
             echo -e "${ROJO}[!] Error al descargar wipwn.py${RESET}"
             exit 1
         }
@@ -225,11 +225,11 @@ mostrar_instrucciones() {
     echo ""
     
     echo -e "${BLANCO}Documentación:${RESET}"
-    echo -e "  ${CYAN}https://github.com/TU_USUARIO/wipwn-mejorado${RESET}"
+    echo -e "  ${CYAN}https://github.com/samVent2/wipwn-mejorado${RESET}"
     echo ""
     
     echo -e "${BLANCO}Soporte:${RESET}"
-    echo -e "  ${CYAN}https://github.com/TU_USUARIO/wipwn-mejorado/issues${RESET}"
+    echo -e "  ${CYAN}https://github.com/samVent2/wipwn-mejorado/issues${RESET}"
     echo ""
     
     echo -e "${AMARILLO}[*] Reinicia la terminal para aplicar los cambios${RESET}"

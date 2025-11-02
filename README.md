@@ -39,7 +39,7 @@
 **Una sola línea:**
 
 ```bash
-curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/install.sh | bash
 ```
 
 Esto instalará:
@@ -59,7 +59,7 @@ pkg update && pkg upgrade -y
 pkg install python git -y
 
 # 3. Clonar repositorio
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 cd wipwn-mejorado
 
 # 4. Dar permisos de ejecución
@@ -77,7 +77,7 @@ source ~/.bashrc
 
 ```bash
 # 1. Clonar repositorio
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 cd wipwn-mejorado
 
 # 2. Dar permisos de ejecución
@@ -268,7 +268,7 @@ PINs predeterminados para fabricantes específicos:
 termux-setup-storage
 
 # 3. Instalar wipwn-mejorado
-curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/install.sh | bash
 
 # 4. Reiniciar terminal
 exit
@@ -517,10 +517,10 @@ OTROS TRATOS EN EL SOFTWARE.
 
 ## 🔗 Enlaces
 
-- **Repositorio:** https://github.com/TU_USUARIO/wipwn-mejorado
-- **Issues:** https://github.com/TU_USUARIO/wipwn-mejorado/issues
-- **Wiki:** https://github.com/TU_USUARIO/wipwn-mejorado/wiki
-- **Releases:** https://github.com/TU_USUARIO/wipwn-mejorado/releases
+- **Repositorio:** https://github.com/samVent2/wipwn-mejorado
+- **Issues:** https://github.com/samVent2/wipwn-mejorado/issues
+- **Wiki:** https://github.com/samVent2/wipwn-mejorado/wiki
+- **Releases:** https://github.com/samVent2/wipwn-mejorado/releases
 
 ---
 

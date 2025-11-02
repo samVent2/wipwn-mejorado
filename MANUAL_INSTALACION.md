@@ -21,7 +21,7 @@
 **Una sola línea:**
 
 ```bash
-curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/install.sh | bash
 ```
 
 **Proceso completo:**
@@ -29,7 +29,7 @@ curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/instal
 ```bash
 # 1. Abrir Termux
 # 2. Ejecutar comando de instalación
-curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/install.sh | bash
 
 # 3. Seguir instrucciones en pantalla:
 #    - Presionar Enter para continuar
@@ -75,7 +75,7 @@ git --version
 ```bash
 # Clonar repositorio
 cd ~
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 
 # Entrar al directorio
 cd wipwn-mejorado
@@ -151,7 +151,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install python3 git -y
 
 # 3. Clonar repositorio
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 cd wipwn-mejorado
 
 # 4. Dar permisos
@@ -177,7 +177,7 @@ sudo pacman -Syu
 sudo pacman -S python git
 
 # 3. Clonar repositorio
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 cd wipwn-mejorado
 
 # 4. Dar permisos
@@ -203,7 +203,7 @@ sudo dnf update -y
 sudo dnf install python3 git -y
 
 # 3. Clonar repositorio
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 cd wipwn-mejorado
 
 # 4. Dar permisos
@@ -255,7 +255,7 @@ sudo apt install python3 git -y
 
 # 3. Clonar repositorio
 cd ~
-git clone https://github.com/TU_USUARIO/wipwn-mejorado.git
+git clone https://github.com/samVent2/wipwn-mejorado.git
 cd wipwn-mejorado
 
 # 4. Dar permisos
@@ -452,10 +452,10 @@ sudo ln -s $(pwd)/wipwn.py /usr/local/bin/wipwn
 **Solución:**
 ```bash
 # Verificar URL del repositorio
-# Reemplazar TU_USUARIO con tu nombre de usuario de GitHub
+# Reemplazar samVent2 con tu nombre de usuario de GitHub
 
 # Alternativa: Descargar directamente
-curl -o wipwn.py https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/wipwn.py
+curl -o wipwn.py https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/wipwn.py
 chmod +x wipwn.py
 ```
 
@@ -608,7 +608,7 @@ source ~/.bashrc
 Si tienes problemas con la instalación:
 
 1. **Revisa esta guía** - La mayoría de problemas están cubiertos aquí
-2. **Busca en Issues** - https://github.com/TU_USUARIO/wipwn-mejorado/issues
+2. **Busca en Issues** - https://github.com/samVent2/wipwn-mejorado/issues
 3. **Abre un nuevo Issue** - Si no encuentras solución
 4. **Contacta por email** - tu.email@ejemplo.com
 
@@ -618,6 +618,6 @@ Si tienes problemas con la instalación:
 
 **¿Instalación exitosa?**
 
-[Ir a Guía de Uso](GUIA_USO_TERMUX.md) | [Ver README](README.md) | [Reportar Problema](https://github.com/TU_USUARIO/wipwn-mejorado/issues)
+[Ir a Guía de Uso](GUIA_USO_TERMUX.md) | [Ver README](README.md) | [Reportar Problema](https://github.com/samVent2/wipwn-mejorado/issues)
 
 </div>

@@ -23,7 +23,7 @@
 ### Método 1: Instalación Automática (Recomendado)
 
 ```bash
-curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/install.sh | bash
 ```
 
 **¿Qué hace este comando?**
@@ -272,7 +272,7 @@ source ~/.bashrc
 python3 ~/wipwn-mejorado/wipwn.py --help
 
 # Opción 3: Reinstalar
-curl -sL https://raw.githubusercontent.com/TU_USUARIO/wipwn-mejorado/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/samVent2/wipwn-mejorado/main/install.sh | bash
 ```
 
 ### Problema 2: "Permission denied"
@@ -467,7 +467,7 @@ Basado en pruebas de la comunidad:
 ### Documentación
 - [README.md](README.md) - Documentación principal
 - [MANUAL_INSTALACION.md](MANUAL_INSTALACION.md) - Instalación manual
-- [Wiki](https://github.com/TU_USUARIO/wipwn-mejorado/wiki) - Guías adicionales
+- [Wiki](https://github.com/samVent2/wipwn-mejorado/wiki) - Guías adicionales
 
 ### Herramientas Complementarias
 - **Reaver** - Ataque WPS
@@ -476,8 +476,8 @@ Basado en pruebas de la comunidad:
 - **Wash** - Escáner WPS
 
 ### Comunidad
-- [Issues](https://github.com/TU_USUARIO/wipwn-mejorado/issues) - Reportar problemas
-- [Discussions](https://github.com/TU_USUARIO/wipwn-mejorado/discussions) - Preguntas y respuestas
+- [Issues](https://github.com/samVent2/wipwn-mejorado/issues) - Reportar problemas
+- [Discussions](https://github.com/samVent2/wipwn-mejorado/discussions) - Preguntas y respuestas
 
 ---
 
@@ -532,6 +532,6 @@ Basado en pruebas de la comunidad:
 
 **¿Necesitas ayuda?**
 
-[Abrir Issue](https://github.com/TU_USUARIO/wipwn-mejorado/issues) | [Ver Wiki](https://github.com/TU_USUARIO/wipwn-mejorado/wiki) | [Contacto](mailto:tu.email@ejemplo.com)
+[Abrir Issue](https://github.com/samVent2/wipwn-mejorado/issues) | [Ver Wiki](https://github.com/samVent2/wipwn-mejorado/wiki) | [Contacto](mailto:tu.email@ejemplo.com)
 
 </div>
