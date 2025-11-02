@@ -197,11 +197,20 @@ crear_wrapper() {
         rm "$WRAPPER"
     fi
     
-    # Crear script wrapper
-    cat > "$WRAPPER" << 'EOF'
+    # Obtener ruta absoluta del usuario actual
+    USER_HOME="$(eval echo ~${SUDO_USER:-$USER})"
+    
+    # Crear script wrapper con ruta absoluta
+    cat > "$WRAPPER" << EOF
 #!/data/data/com.termux/files/usr/bin/bash
 # wipwn-mejorado wrapper script
-python3 "$HOME/wipwn-mejorado/wipwn.py" "$@"
+# Detectar usuario real (funciona con sudo)
+if [ -n "\$SUDO_USER" ]; then
+    REAL_HOME="\$(eval echo ~\$SUDO_USER)"
+else
+    REAL_HOME="\$HOME"
+fi
+python3 "\$REAL_HOME/wipwn-mejorado/wipwn.py" "\$@"
 EOF
     
     # Dar permisos de ejecución
