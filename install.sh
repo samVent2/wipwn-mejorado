@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 #
 # wipwn-mejorado - Script de Instalación Automática para Termux
-# Versión: 4.0.0
+# Versión: 4.1.0
 # Autor: wipwn-mejorado team
 # Licencia: MIT
 #
@@ -26,7 +26,7 @@ mostrar_banner() {
     echo "╚╩╝╩╩  ╚╩╝╝╚╝   ╩ ╩╚═╝╚╝╚═╝╩╚═╩ ╩═╩╝╚═╝"
     echo -e "${RESET}"
     echo -e "${VERDE}Instalador Automático para Termux${RESET}"
-    echo -e "${AMARILLO}Versión 4.0 | 76 Algoritmos Verificables${RESET}"
+    echo -e "${AMARILLO}Versión 4.1 | 76 Algoritmos | Escaneo Automático${RESET}"
     echo -e "${MAGENTA}100% Código Abierto y Auditable${RESET}"
     echo -e "${CYAN}======================================================================${RESET}"
     echo ""
@@ -183,28 +183,36 @@ crear_alias() {
     echo -e "${AMARILLO}[*] Reinicia la terminal o ejecuta: source ~/.bashrc${RESET}"
 }
 
-# Crear enlace simbólico
-crear_enlace() {
+# Crear script wrapper para sudo
+crear_wrapper() {
     echo -e "\n${CYAN}======================================================================${RESET}"
-    echo -e "${AMARILLO}[*] Creando enlace simbólico...${RESET}"
+    echo -e "${AMARILLO}[*] Creando script wrapper...${RESET}"
     echo -e "${CYAN}======================================================================${RESET}\n"
     
     BIN_DIR="$PREFIX/bin"
+    WRAPPER="$BIN_DIR/wipwn"
     
-    # Eliminar enlace anterior si existe
-    if [ -L "$BIN_DIR/wipwn" ]; then
-        rm "$BIN_DIR/wipwn"
+    # Eliminar wrapper anterior si existe
+    if [ -f "$WRAPPER" ]; then
+        rm "$WRAPPER"
     fi
     
-    # Crear enlace simbólico
-    ln -s "$HOME/wipwn-mejorado/wipwn.py" "$BIN_DIR/wipwn" || {
-        echo -e "${ROJO}[!] Error al crear enlace simbólico${RESET}"
+    # Crear script wrapper
+    cat > "$WRAPPER" << 'EOF'
+#!/data/data/com.termux/files/usr/bin/bash
+# wipwn-mejorado wrapper script
+python3 "$HOME/wipwn-mejorado/wipwn.py" "$@"
+EOF
+    
+    # Dar permisos de ejecución
+    chmod +x "$WRAPPER" || {
+        echo -e "${ROJO}[!] Error al crear wrapper${RESET}"
         echo -e "${AMARILLO}[*] Usa el alias en su lugar${RESET}"
         return 1
     }
     
-    echo -e "${VERDE}[+] Enlace simbólico creado${RESET}"
-    echo -e "${AMARILLO}[*] Ahora puedes ejecutar: wipwn${RESET}"
+    echo -e "${VERDE}[+] Script wrapper creado${RESET}"
+    echo -e "${AMARILLO}[*] Ahora puedes ejecutar: wipwn (con o sin sudo)${RESET}"
 }
 
 # Mostrar instrucciones finales
@@ -220,8 +228,11 @@ mostrar_instrucciones() {
     echo -e "  ${AMARILLO}# Generar PINs${RESET}"
     echo -e "  wipwn -b AA:BB:CC:DD:EE:FF --todos"
     echo ""
+    echo -e "  ${AMARILLO}# Escanear redes WPS (requiere root)${RESET}"
+    echo -e "  sudo wipwn -i wlan0 --escanear"
+    echo ""
     echo -e "  ${AMARILLO}# Modo auto-attack (requiere root)${RESET}"
-    echo -e "  sudo wipwn -i wlan0 -b AA:BB:CC:DD:EE:FF --auto-attack"
+    echo -e "  sudo wipwn -i wlan0 --auto-attack"
     echo ""
     
     echo -e "${BLANCO}Documentación:${RESET}"
@@ -240,7 +251,7 @@ mostrar_instrucciones() {
 main() {
     mostrar_banner
     
-    echo -e "${BLANCO}Este script instalará wipwn-mejorado v4.0 en Termux${RESET}"
+    echo -e "${BLANCO}Este script instalará wipwn-mejorado v4.1 en Termux${RESET}"
     echo -e "${AMARILLO}Presiona Enter para continuar o Ctrl+C para cancelar...${RESET}"
     read
     
@@ -250,7 +261,7 @@ main() {
     instalar_herramientas_ataque
     descargar_wipwn
     crear_alias
-    crear_enlace
+    crear_wrapper
     mostrar_instrucciones
 }
 
